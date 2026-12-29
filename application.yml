@@ -1,0 +1,3 @@
+# Configuration commune à TOUS les microservices
+agri:
+  message: "Réglage commun à tous les services"

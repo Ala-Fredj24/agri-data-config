@@ -1,0 +1,3 @@
+# Configuration propre au service Producteurs
+agri:
+  message: "Réglage spécifique au service Producteurs"
